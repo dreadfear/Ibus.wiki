@@ -11,6 +11,7 @@ Welcome to the Shinkai wiki!
 *  Avoid complex CSS selector  **descendant selectors in particular** require more cpu
 ## Reference
  [Efficient JavaScript](https://dev.opera.com/articles/efficient-javascript/?page=3)
+
  [REFLOWS & REPAINTS: CSS PERFORMANCE MAKING YOUR JAVASCRIPT SLOW?](http://www.stubbornella.org/content/2009/03/27/reflows-repaints-css-performance-making-your-javascript-slow/)
 ***
 # 

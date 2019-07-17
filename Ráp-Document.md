@@ -85,5 +85,15 @@ Cấu hình custom script và danh sách sản phẩm
 
 
 
+-How to set style for div  in XSLT
+
+
+
+	<xsl:attribute name="style">
+				<xsl:text disable-output-escaping="yes">
+					background-color:
+				</xsl:text>
+				<xsl:value-of disable-output-escaping="yes" select="Color"></xsl:value-of>
+			</xsl:attribute>
 
 

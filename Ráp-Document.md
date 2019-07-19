@@ -99,7 +99,9 @@ Cấu hình custom script và danh sách sản phẩm
 
 # Background image XSLT
 thêm vào ngay saou class muốn hiển thị bg
- 	`<xsl:apply-templates select="/NewsDetail/NewsImages" mode="ImageBG"></xsl:apply-templates>`
+
+ 	<xsl:apply-templates select="/NewsDetail/NewsImages" mode="ImageBG"></xsl:apply-templates>
+
 Loop Get background ImageL:
  
 	<xsl:template match="NewsImages" mode="ImageBg">

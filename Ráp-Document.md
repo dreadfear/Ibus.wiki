@@ -102,18 +102,18 @@ thêm vào ngay saou class muốn hiển thị bg
  	`<xsl:apply-templates select="/NewsDetail/NewsImages" mode="ImageBG"></xsl:apply-templates>`
 Loop Get background ImageL:
  
-	`<xsl:template match="NewsImages" mode="ImageBg">`
-		`<xsl:if test="position()=2">`
-			`<xsl:attribute name="style">`
-				`<xsl:text disable-output-escaping="yes">`
-					`background-image: url(`
-				`</xsl:text>`
-				`<xsl:value-of select="ImageUrl"></xsl:value-of>`
-				`<xsl:text disable-output-escaping="yes">`
-					`);background-repeat: no-repeat;background-size:auto;background-position: right 20%;`
+	<xsl:template match="NewsImages" mode="ImageBg">
+		<xsl:if test="position()=2">
+			<xsl:attribute name="style">
+				<xsl:text disable-output-escaping="yes">
+					background-image: url(
+				</xsl:text>
+				<xsl:value-of select="ImageUrl"></xsl:value-of>
+				<xsl:text disable-output-escaping="yes">
+					);background-repeat: no-repeat;background-size:auto;background-position: right 20%;
 
-				`</xsl:text>`
-			`</xsl:attribute>`
-		`</xsl:if>`
-	`</xsl:template>`
+				</xsl:text>
+			</xsl:attribute>
+		</xsl:if>
+	</xsl:template>
 

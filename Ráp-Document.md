@@ -125,4 +125,8 @@ Loop Get background ImageL:
 
 
 Subscribe form 
-
+ Resource
+Setting key : NewsletterWatermarkTextSetting
+control type text box 
+false 
+500

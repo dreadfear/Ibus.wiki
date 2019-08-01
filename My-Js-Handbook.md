@@ -1,5 +1,6 @@
 ## Remove active when click outside
  Remove when click outside the circle
+
 `const $menu = $(".searchbox");`
 `$(document).mouseup(e => {`
 	`if (`

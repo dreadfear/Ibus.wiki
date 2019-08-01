@@ -130,3 +130,32 @@ Setting key : NewsletterWatermarkTextSetting
 control type text box 
 false 
 500
+
+
+
+
+
+Social network:
+<div class="social-network-wrapper">
+<div class="social-network-button">
+<div class="fb-share-button" data-layout="button_count" data-size="small">
+<a target="_blank" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdevelopers.facebook.com%2Fdocs%2Fplugins%2F&amp;src=sdkpreparse" class="fb-xfbml-parse-ignore">
+Share
+<xsl:attribute name="data-href">
+<xsl:value-of select="/NewsDetail/FullUrl"></xsl:value-of>
+</xsl:attribute>
+</a>
+</div>
+</div>
+<div class="social-network-button">
+<div class="fb-like" data-href="https://developers.facebook.com/docs/plugins/" data-width="" data-layout="button" data-action="like" data-size="small" data-show-faces="true" data-share="false"></div>
+</div>
+<div class="social-network-button">
+<div class="fb-save" data-size="small">
+<xsl:attribute name="data-uri">
+<xsl:value-of select="/NewsDetail/FullUrl"></xsl:value-of>
+</xsl:attribute>
+</div>
+</div>
+</div>
+

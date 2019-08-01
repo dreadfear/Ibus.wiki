@@ -135,7 +135,8 @@ false
 
 
 
-Social network:
+## Social network:
+
 `<div class="social-network-wrapper">`
 `<div class="social-network-button">`
 `<div class="fb-share-button" data-layout="button_count" data-size="small">`

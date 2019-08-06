@@ -160,3 +160,10 @@ false
 `</div>`
 `</div>`
 Ráp Bannner get url thêm vào thẻ a
+
+## Mở validation cho from Wizard
+Thêm dòng  này vào user.config
+ `<add key="FormWizard:EnableRegexValidation" value="true" />`
+Sau đó qua web.config nhấn enter xuống 1 dòng
+
+

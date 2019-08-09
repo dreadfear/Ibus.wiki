@@ -165,5 +165,6 @@ Ráp Bannner get url thêm vào thẻ a
 Thêm dòng  này vào user.config
  `<add key="FormWizard:EnableRegexValidation" value="true" />`
 Sau đó qua web.config nhấn enter xuống 1 dòng
-
+## CopyRight Code :
+`<portal:CopyrightLabel ID="cl1" runat="server" ShowYear="true" BeginYear="2017" />`
 

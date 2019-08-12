@@ -159,6 +159,14 @@ false
 `</div>`
 `</div>`
 `</div>`
+`		<div class="social-network-button">`
+								`<a class="twitter-share-button">`
+									`<xsl:attribute name="href">`
+										`<xsl:value-of select="/NewsDetail/FullUrl"></xsl:value-of>`
+									`</xsl:attribute>`
+									`Tweet`
+								`</a>`
+							`</div>`
 Ráp Bannner get url thêm vào thẻ a
 
 ## Mở validation cho from Wizard

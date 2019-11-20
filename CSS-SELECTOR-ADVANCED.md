@@ -5,3 +5,5 @@
 `[href^="https"]`
 ## Select End with
 `[href$=".pdf"]`
+## Max with character
+`max-width:8ch`

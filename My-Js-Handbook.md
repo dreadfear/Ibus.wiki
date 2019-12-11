@@ -11,3 +11,13 @@
 		`$menu.removeClass("active");`
 	`}`
 `});`
+
+
+## Load js file when body have specific class
+`if ($("body").hasClass("news-display")) {
+  
+	var script = document.createElement('script'); 
+			script.src =  
+	"/Data/Sites/1/skins/default/js/app.js?v=1.0.0"; 
+			document.head.appendChild(script) 
+	  }`

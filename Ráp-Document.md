@@ -178,4 +178,7 @@ Thêm dòng  này vào user.config
 Sau đó qua web.config nhấn enter xuống 1 dòng
 ## CopyRight Code :
 `<portal:CopyrightLabel ID="cl1" runat="server" ShowYear="true" BeginYear="2017" />`
+## Regex phone
 
+`^[0-9]{10}$`
+## Regex Email

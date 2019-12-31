@@ -183,4 +183,4 @@ Sau đó qua web.config nhấn enter xuống 1 dòng
 `^[0-9]{10}$`
 ## Regex Email
 ## Direct link to sub zone
-http://~/
+`http://~/`

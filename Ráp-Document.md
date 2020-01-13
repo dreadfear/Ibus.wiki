@@ -184,3 +184,19 @@ Sau đó qua web.config nhấn enter xuống 1 dòng
 ## Regex Email
 ## Direct link to sub zone
 `http://~/`
+
+
+## Social with print
+`	<div class="social-network-wrapper">
+			<div class="social-button twitter"><a href="#">
+					<em class="fab fa-twitter"></em>
+				</a></div>
+			<div class="social-button fb"><a href="#" target='_blank'>
+					<xsl:attribute name='href'>
+						<xsl:text>https://www.facebook.com/sharer/sharer.php?u=</xsl:text>
+						<xsl:value-of select='/NewsDetail/FullUrl'></xsl:value-of>
+					</xsl:attribute><em class="fab fa-facebook-f"></em>
+				</a></div>
+			<div class="social-button print"><a href="javascript:if(window.print)window.print()"><em
+						class="mdi mdi-printer "></em></a></div>
+		</div>`

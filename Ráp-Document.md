@@ -280,3 +280,13 @@ Sau đó qua web.config nhấn enter xuống 1 dòng
 		</xsl:if>
 	</xsl:template>
 </xsl:stylesheet>`
+
+
+## Fancybox Gallery
+`			<div class="hidden">
+							<xsl:if test="count(NewsImages)>1">
+								<xsl:apply-templates select="NewsImages">
+									<xsl:with-param name="position" select="position()"></xsl:with-param>
+								</xsl:apply-templates>
+							</xsl:if>
+						</div>`

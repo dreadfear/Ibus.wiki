@@ -1,9 +1,10 @@
 # Something in my collections
 ## Overflow current chrome and firefox width
-`		.over-flow-scollbar
+`				.over-flow-scollbar
 					height: 500px
 					overflow-y: scroll
 					scrollbar-width: thin
+					scrollbar-color: $main #b2b2b2
 					&::-webkit-scrollbar
 						background: #b2b2b2
 						width: 5px

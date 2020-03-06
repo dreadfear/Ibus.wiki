@@ -1,0 +1,14 @@
+# Something in my collections
+## Overflow current chrome and firefox width
+`		.over-flow-scollbar
+					height: 500px
+					overflow-y: scroll
+					scrollbar-width: thin
+					&::-webkit-scrollbar
+						background: #b2b2b2
+						width: 5px
+					&::-webkit-scrollbar-track
+						-webkit-box-shadow: inset 0 0 6px #b2b2b2
+						background-color: #b2b2b2
+					&::-webkit-scrollbar-thumb
+						background-color: $main`

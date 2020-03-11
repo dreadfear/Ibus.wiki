@@ -283,43 +283,39 @@ Sau đó qua web.config nhấn enter xuống 1 dòng
 
 
 ## Fancybox Gallery
-`			<div class="hidden">
-							<xsl:if test="count(NewsImages)>1">
-								<xsl:apply-templates select="NewsImages">
-									<xsl:with-param name="position" select="position()"></xsl:with-param>
-								</xsl:apply-templates>
-							</xsl:if>
-						</div>`
+	`	<div class="hidden">`
+							`<xsl:if test="count(NewsImages)>1">`
+								`<xsl:apply-templates select="NewsImages">`
+									`<xsl:with-param name="position" select="position()"></xsl:with-param>`
+								`</xsl:apply-templates>`
+							`</xsl:if>`
+						`</div>`
 
 
 ## Get FileName form FileUrl
 ### Put this at the end
-`<xsl:template name="get-file-name">
-		<xsl:param name="input" />
 
-		<xsl:choose>
-			<xsl:when test="contains($input, '/')">
-				<xsl:call-template name="get-file-name">
-					<xsl:with-param name="input" select="substring-after($input, '/')" />
-				</xsl:call-template>
-			</xsl:when>
-			<xsl:otherwise>
-				<xsl:value-of select="$input" />
-			</xsl:otherwise>
-		</xsl:choose>
+`<xsl:template name="get-file-name">`
+`<xsl:param name="input" />`
+`<xsl:choose>`
+`<xsl:when test="contains($input, '/')">`
+`<xsl:call-template name="get-file-name">`
+`<xsl:with-param name="input" select="substring-after($input, '/')" />`
+`</xsl:call-template>`
+`</xsl:when>`
+`<xsl:otherwise>`
+`<xsl:value-of select="$input" />`
+`</xsl:otherwise>`
+`</xsl:choose>`
+`</xsl:template>`
 
-	</xsl:template>
-`
 ### Get the value to pass to parameter
-`<xsl:variable name="url">
-
-											<xsl:value-of disable-output-escaping="yes" select="/ProductDetail/FileUrl">
-											</xsl:value-of>
-										</xsl:variable>
-
-										<xsl:call-template name="get-file-name">
-											<xsl:with-param name="input" select="$url" />
-										</xsl:call-template>
+`<xsl:variable name="url">`
+`<xsl:value-of disable-output-escaping="yes" select="/ProductDetail/FileUrl">`
+`</xsl:value-of>`
+`</xsl:variable>`
+`<xsl:call-template name="get-file-name">`
+`<xsl:with-param name="input" select="$url" />`
+`</xsl:call-template>`
 
 
-`

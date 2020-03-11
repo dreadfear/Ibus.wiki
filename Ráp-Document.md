@@ -294,8 +294,7 @@ Sau đó qua web.config nhấn enter xuống 1 dòng
 
 ## Get FileName form FileUrl
 ### Put this at the end
-`
-	<xsl:template name="get-file-name">
+`<xsl:template name="get-file-name">
 		<xsl:param name="input" />
 
 		<xsl:choose>
@@ -312,8 +311,7 @@ Sau đó qua web.config nhấn enter xuống 1 dòng
 	</xsl:template>
 `
 ### Get the value to pass to parameter
-`
-	<xsl:variable name="url">
+`<xsl:variable name="url">
 
 											<xsl:value-of disable-output-escaping="yes" select="/ProductDetail/FileUrl">
 											</xsl:value-of>

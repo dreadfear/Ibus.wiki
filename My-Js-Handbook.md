@@ -21,3 +21,15 @@
 	"/Data/Sites/1/skins/default/js/app.js?v=1.0.0"; 
 			document.head.appendChild(script) 
 	  }`
+## Smooth scroll shit
+`  $(document).ready(function () {`
+	`//Smooth scroll the whole HTMl`
+	`if (window.location.hash) {`
+		`var hash = window.location.hash;`
+		`let offset = 150;`
+		`$('html, body').animate({`
+			`scrollTop: $(hash).offset().top - offset`
+		`}, 800, 'swing');`
+	`}`
+`})`
+

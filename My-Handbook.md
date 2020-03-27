@@ -13,3 +13,6 @@
 						background-color: #b2b2b2
 					&::-webkit-scrollbar-thumb
 						background-color: $main`
+
+## Fancy box close
+`button.btn.btn-modal-close(data-fancybox-close='')`

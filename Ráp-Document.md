@@ -319,3 +319,10 @@ Sau đó qua web.config nhấn enter xuống 1 dòng
 `</xsl:call-template>`
 
 
+## Remove captcha
+`$(window).bind("load", function () {`
+	`$('.rcRefreshImage').html('');`
+	`$('.rcRefreshImage').on('click', function () {`
+		`$(this).html('')`
+	`});`
+`});`

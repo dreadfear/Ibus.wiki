@@ -33,3 +33,55 @@
 	`}`
 `})`
 
+## Fullpage
+`$('#fullpage').fullpage({
+		//Navigation
+		licenseKey: 'A3DA879C-B1254377-8A906973-AAE812EA',
+		bigSectionsDestination: top,
+		menu: '#menu-parallax',
+		lockAnchors: false,
+		anchors: ['home', 'about','news','partner'],
+		navigation: true,
+		navigationPosition: 'right',
+		navigationTooltips: ['Home', 'About','News','Partner'],
+		showActiveTooltip: false,
+		slidesNavigation: true,
+		slidesNavPosition: 'bottom',
+
+		//Scrolling
+		css3: true,
+		scrollingSpeed: 700,
+		autoScrolling: true,
+		fitToSection: true,
+		fitToSectionDelay: 1000,
+		scrollBar: false,
+		easing: 'easeInOutCubic',
+		easingcss3: 'ease',
+		loopBottom: false,
+		loopTop: false,
+		loopHorizontal: true,
+		continuousVertical: false,
+		scrollOverflow: false,
+		touchSensitivity: 15,
+		normalScrollElementTouchThreshold: 5,
+
+		//Accessibility
+		keyboardScrolling: true,
+		animateAnchor: true,
+		recordHistory: true,
+
+		//Design
+		controlArrows: true,
+		verticalCentered: true,
+		resize: false,
+		responsiveWidth: 0,
+		responsiveHeight: 0,
+
+		//Custom selectors
+		sectionSelector: 'section',
+		dragAndMove: true,
+		//events
+		afterLoad: function(){
+			$('.fp-table.active .aos-init').addClass('aos-animate');
+		},
+	});`

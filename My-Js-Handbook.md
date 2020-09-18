@@ -34,7 +34,8 @@
 `})`
 
 ## Fullpage
-`$('#fullpage').fullpage({
+`
+ $('#fullpage').fullpage({
 		//Navigation
 		licenseKey: 'A3DA879C-B1254377-8A906973-AAE812EA',
 		bigSectionsDestination: top,

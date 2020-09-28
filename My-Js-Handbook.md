@@ -86,3 +86,5 @@
 			$('.fp-table.active .aos-init').addClass('aos-animate');
 		},
 	});`
+## Disable right click
+ `	document.addEventListener("contextmenu", event => event.preventDefault());`

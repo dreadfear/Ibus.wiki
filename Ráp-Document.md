@@ -326,3 +326,13 @@ Sau đó qua web.config nhấn enter xuống 1 dòng
 		`$(this).html('')`
 	`});`
 `});`
+
+##Dealer
+ Copy file edit in file js:
+`
+
+
+
+$('li').html('<address><p class="name">' + v.getAttribute('name') + '</p><p><em class="mdi mdi-map-marker"></em><span>' + v.getAttribute('address') + '</span></p><p><em class="mdi mdi-phone"></em><span> Tel: ' + v.getAttribute('phone') + '</span></p></address></li>').attr('id', "l_" + marker['__gm_id']).attr('data-map', v.getAttribute('des'))
+`![](https://imgur.com/AfNINAH)
+Edit file fine #list change HTML remember to add #address and #distance to make the button work

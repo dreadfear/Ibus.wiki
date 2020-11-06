@@ -16,3 +16,9 @@
 
 ## Fancy box close
 `button.btn.btn-modal-close(data-fancybox-close='')`
+## Select background
+`		select
+			-webkit-appearance: none
+			-moz-appearance: none
+			background: url('../img/icon/chevron.png') no-repeat calc(100% - 15px)  #ffffff !important
+			background-position: 95% 50%`

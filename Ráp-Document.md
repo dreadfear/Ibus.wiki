@@ -330,7 +330,13 @@ Sau đó qua web.config nhấn enter xuống 1 dòng
 ##Dealer
  Copy file edit in file js:
 `
-
+`
+                if (obj.find('option').length == 3) {
+                    obj.addClass('hidden');
+                    obj.find('option').eq(2).prop('selected', true);
+                    $('#ddlCountry').trigger('change');
+                    console.log(23123123)
+                }`
 
 
 $('li').html('<address><p class="name">' + v.getAttribute('name') + '</p><p><em class="mdi mdi-map-marker"></em><span>' + v.getAttribute('address') + '</span></p><p><em class="mdi mdi-phone"></em><span> Tel: ' + v.getAttribute('phone') + '</span></p></address></li>').attr('id', "l_" + marker['__gm_id']).attr('data-map', v.getAttribute('des'))

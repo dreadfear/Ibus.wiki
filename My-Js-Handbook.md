@@ -90,7 +90,8 @@
  `	document.addEventListener("contextmenu", event => event.preventDefault());`
 ## Read more
 ### Sass 
-`.read-more-wrapper
+`
+.read-more-wrapper
 	@apply pt-8
 	.content-text
 		.row
@@ -135,7 +136,8 @@
 						transition: .3s all ease-in-out
 						opacity: 0`
 ### Mock up
-`.read-more-wrapper
+`
+.read-more-wrapper
 	.content-text
 		p Lorem ipsum dolor sit amet consectetur adipisicing elit. Et voluptatum modi perferendis debitis cum quas in nesciunt, quod autem aut fugiat id at doloremque sapiente, recusandae optio! Dicta, quae vitae!
 		.btn-center
@@ -144,7 +146,8 @@
 				span.text-2 Return
 				em.mdi.mdi-chevron-down`
 ### Javascript
-`function toggleWatchMore() {
+`
+function toggleWatchMore() {
 
 	let button = $(".read-more-wrapper .btn-view-more");
 	let content = $(".read-more-wrapper .content-text ");

@@ -344,3 +344,5 @@ $('li').html('<address><p class="name">' + v.getAttribute('name') + '</p><p><em 
 Edit file fine #list change HTML remember to add #address and #distance to make the button work
 ## h2
 ``
+## Fancybox in form
+`$.fancybox.defaults.parentEl= "form";`

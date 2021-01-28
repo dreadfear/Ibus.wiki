@@ -346,3 +346,9 @@ Edit file fine #list change HTML remember to add #address and #distance to make 
 ``
 ## Fancybox in form
 `$.fancybox.defaults.parentEl= "form";`
+## Fancybox with thumbnail
+`	$('[data-fancybox]').fancybox({
+		slideShow: {
+			autoStart: true
+		}
+	})`

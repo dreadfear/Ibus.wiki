@@ -352,3 +352,9 @@ Edit file fine #list change HTML remember to add #address and #distance to make 
 			autoStart: true
 		}
 	})`
+## Address list Status
+`  <div runat="server" visible='<%#Convert.ToBoolean(Eval("IsDefault"))%>'> 
+                            <div class="type">
+                              <%# CanhCam.Web.AccountUI.AccountHelper.GetIsDefaultText(Convert.ToBoolean(Eval("IsDefault")))%>
+                            </div>
+                          </div>`

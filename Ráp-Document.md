@@ -358,3 +358,15 @@ Edit file fine #list change HTML remember to add #address and #distance to make 
                               <%# CanhCam.Web.AccountUI.AccountHelper.GetIsDefaultText(Convert.ToBoolean(Eval("IsDefault")))%>
                             </div>
                           </div>`
+## Graident text
+`			background-size: 100%
+			background-repeat: repeat
+			-webkit-background-clip: text
+			-webkit-text-fill-color: transparent 
+			-moz-background-clip: text
+			-moz-text-fill-color: transparent
+			background-image: #9f0000
+			background-image: -moz-linear-gradient(left,  #9f0000 7%, #e51c1c 34%, #960000 59%, #e51c1c 86%)
+			background-image: -webkit-linear-gradient(left,  #9f0000 7%,#e51c1c 34%,#960000 59%,#e51c1c 86%)
+			background-image: linear-gradient(to right,  #9f0000 7%,#e51c1c 34%,#960000 59%,#e51c1c 86%)
+`

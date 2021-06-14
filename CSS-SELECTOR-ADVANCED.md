@@ -14,4 +14,13 @@
 ## Change color of text when select
 `::selection
   background: blue`
-##
+## background gradient icon
+
+	`	.fa-gradient
+
+						&:before
+							color: transparent
+							position: relative
+							background-clip: text
+							-webkit-background-clip: text
+							background-image: linear-gradient(45deg, #405de6, #5851db, #833ab4, #c13584, #e1306c, #fd1d1d)`

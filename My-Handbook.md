@@ -22,3 +22,5 @@
 			-moz-appearance: none
 			background: url('../img/icon/chevron.png') no-repeat calc(100% - 15px)  #ffffff !important
 			background-position: 95% 50%`
+## Spotify Background make text readable
+`background: linear-gradient(0deg, #00000038 30%, #ffffff44 100%)`

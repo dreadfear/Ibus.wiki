@@ -370,3 +370,104 @@ Edit file fine #list change HTML remember to add #address and #distance to make 
 			background-image: -webkit-linear-gradient(left,  #9f0000 7%,#e51c1c 34%,#960000 59%,#e51c1c 86%)
 			background-image: linear-gradient(to right,  #9f0000 7%,#e51c1c 34%,#960000 59%,#e51c1c 86%)
 `
+## Filter with select
+### SCript
+`	/****************/
+	/* Ajax process */
+	/****************/
+	$("body").on("change", '.ajaxsort', function () {
+		ProcessAjax($(this).val());
+
+	});
+
+	$("body").on("click", 'a.ajaxlink', function (e) {
+		e.preventDefault();
+		/*	
+		if uncomment the above line, html5 nonsupported browers won't change the url but will display the ajax content;
+		if commented, html5 nonsupported browers will reload the page to the specified link. 
+		*/
+
+		ProcessAjax($(this).attr('href'));
+
+		//window.scrollTo(0, 0);
+		if ($(this).parent().hasClass('reset_wrap'))
+			initSlider();
+
+		return false;
+	});
+
+	function ProcessAjax(pageurl) {
+		//to get the ajax content and display in div with id 'content'
+		$.ajax({
+			url: pageurl,
+			data: {
+				isajax: true
+			},
+			success: function (data) {
+				$('.ajaxresponse').html($(data).find('.ajaxresponse').html());
+				$('.ajaxfilterresponse').html($(data).find('.ajaxfilterresponse').html());
+				$('.ajaxbrandresponse').html($(data).find('.ajaxbrandresponse').html());
+				$('.productpager').remove();
+				$(data).find('.productpager').insertAfter($('.ajaxresponse'));
+				if ($("body").hasClass("product-display-page")) {
+					if ($(".type-sort-wrapper").length) {
+						$('.type-sort-wrapper').appendTo('.product-list-wrapper .product-filter-wrap')
+					}
+				}
+			}
+		});
+
+		//to change the browser URL to 'pageurl'
+		if (pageurl != window.location) {
+			window.history.pushState({
+				path: pageurl
+			}, '', pageurl);
+		}
+	}
+`
+### XSLT
+`<?xml version="1.0" encoding="utf-8"?>
+<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+	xmlns:msxsl="urn:schemas-microsoft-com:xslt" exclude-result-prefixes="msxsl">
+	<xsl:output method="html" indent="yes" />
+
+	<xsl:template match="/">
+		<div class="btn-gap">
+			<div class="block-title">
+				<xsl:value-of disable-output-escaping="yes" select="/ProductFilter/ZoneTitle"></xsl:value-of>
+			</div>
+			<div class="project-filter-wrap ajaxfilterresponse">
+				<xsl:apply-templates select="/ProductFilter/Group"></xsl:apply-templates>
+
+
+			</div>
+		</div>
+	</xsl:template>
+	<xsl:template match="Group">
+		<div class="project-filter">
+			<select class="ajaxsort">
+				<option>
+					<xsl:attribute name="value">
+						<xsl:value-of select="ClearUrl"></xsl:value-of>
+					</xsl:attribute>
+					<xsl:value-of disable-output-escaping="yes" select="Title"></xsl:value-of>
+				</option>
+				<xsl:apply-templates select="Option"></xsl:apply-templates>
+			</select>
+		</div>
+	</xsl:template>
+	<xsl:template match="Option">
+		<option>
+			<xsl:if test="IsActive='true'">
+				<xsl:attribute name="selected">
+					<xsl:text>selected</xsl:text>
+				</xsl:attribute>
+			</xsl:if>
+			<xsl:attribute name="value">
+				<xsl:value-of select="Url"></xsl:value-of>
+			</xsl:attribute>
+			<xsl:value-of select="Title"></xsl:value-of>
+		</option>
+	</xsl:template>
+</xsl:stylesheet>
+`

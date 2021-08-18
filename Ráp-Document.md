@@ -471,3 +471,17 @@ Edit file fine #list change HTML remember to add #address and #distance to make 
 	</xsl:template>
 </xsl:stylesheet>
 `
+## Next section
+`	$(".arrow-down").click(function () {
+		var $nextElement = $(this).parent().next();
+		// Check if next element actually exists
+		if ($nextElement.length) {
+			// If yes, update:
+			// 1. $currentElement
+			// 2. Scroll position
+			$('html, body').stop(true).animate({
+				scrollTop: $nextElement.offset().top
+			}, 600);
+		}
+		return false;
+	});`

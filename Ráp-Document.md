@@ -485,3 +485,7 @@ Edit file fine #list change HTML remember to add #address and #distance to make 
 		}
 		return false;
 	});`
+
+
+`    <add key="UseLegacyCryptoHelper" value="false" />
+`

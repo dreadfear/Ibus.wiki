@@ -89,70 +89,23 @@
 ## Disable right click
  `	document.addEventListener("contextmenu", event => event.preventDefault());`
 ## Read more
-### Sass 
 `
-.read-more-wrapper
-	@apply pt-8
-	.content-text
-		.row
-			display: flex
-		img
-			&:nth-child(1),
-			&:nth-child(2)
-				@apply block
-		p
-			display: none
-			@apply mb-2
-			&:nth-child(1),
-			&:nth-child(2),
-			&:nth-child(3)
-				@apply block
-				
-		.btn-view-more
-			@apply mt-4
-
-			.text-2
-				@apply hidden
-			&:hover
-				em
-					transform: translateX(0)
-	
-		&.active
-			p
-				@apply block
-		
-			.btn-view-more
-				span
-					&:first-child
-						display: none
-					&:last-child
-						display: block
-				.text-1
-					@apply hidden
-				.text-2
-					@apply block
-				em
-					&:after
-						transition: .3s all ease-in-out
-						opacity: 0`
-### Mock up
-`
-.read-more-wrapper
-	.content-text
-		p Lorem ipsum dolor sit amet consectetur adipisicing elit. Et voluptatum modi perferendis debitis cum quas in nesciunt, quod autem aut fugiat id at doloremque sapiente, recusandae optio! Dicta, quae vitae!
-		.btn-center
-			.btn.btn-view-more
-				span.text-1 Read more
-				span.text-2 Return
-				em.mdi.mdi-chevron-down`
-### Javascript
-`
+// //Toggle watch more
 function toggleWatchMore() {
+	if ($(".read-more-wrapper .content-text").outerHeight() < 400) {
+		$('.read-more-wrapper').find('.btn-view-more').remove();
+	} else {
+		$(".read-more-wrapper .content-text").css({
+			"height": "400"
+		})
 
+	}
 	let button = $(".read-more-wrapper .btn-view-more");
 	let content = $(".read-more-wrapper .content-text ");
+
 	button.on("click", function () {
 		content.toggleClass('active')
 	});
 
-}`
+}
+`

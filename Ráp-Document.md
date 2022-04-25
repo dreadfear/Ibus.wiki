@@ -489,3 +489,10 @@ Edit file fine #list change HTML remember to add #address and #distance to make 
 
 `    <add key="UseLegacyCryptoHelper" value="false" />
 `
+## Fancybox location
+`
+Fancybox.bind("[data-fancybox]", {
+	parentEl: document.forms[0], // Element containing main structure
+});
+
+`

@@ -253,3 +253,5 @@ Fancybox.bind("[data-fancybox]", {
 });
 
 `
+## Check Zone News
+`	<xsl:if test="Url !='#'">`

@@ -1,0 +1,5 @@
+# Tạo theme
+tạo theme global như layout master xài cho tất cả
+# Tạo Custom field
+![image](https://user-images.githubusercontent.com/46348001/185336135-447329f9-fa3d-4966-a5c1-5427590dc5dd.png)
+

@@ -5,4 +5,5 @@ tạo theme global như layout master xài cho tất cả
 Chọn Location vị trí tất cả các page nếu là global
 ![image](https://user-images.githubusercontent.com/46348001/185336376-adcf33d2-42e0-4154-8a08-405757d23811.png)
 # Tạo vị trí menu
-![image](https://user-images.githubusercontent.com/46348001/185353824-d1f812ed-fb9e-4d7e-b7c7-920ed79de919.png)
+![image](https://user-images.githubusercontent.com/46348001/185353927-3a0ca294-4f1d-4861-aea4-47f139f7fdff.png)
+

@@ -255,3 +255,6 @@ Fancybox.bind("[data-fancybox]", {
 `
 ## Check Zone News
 `	<xsl:if test="Url !='#'">`
+
+## Add webp
+`  <mimeMap fileExtension=".webp" mimeType="image/webp" /> `

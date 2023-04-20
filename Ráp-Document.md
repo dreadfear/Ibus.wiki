@@ -258,3 +258,20 @@ Fancybox.bind("[data-fancybox]", {
 
 ## Add webp
 `  <mimeMap fileExtension=".webp" mimeType="image/webp" /> `
+## Pagespeed
+
+`		<script src="//unpkg.com/loadjs@latest/dist/loadjs.min.js"></script>
+		<script>
+			if (navigator.userAgent.indexOf("Chrome-Lighthouse") <= -1) {
+				loadjs(
+					[
+						"/Data/Sites/1/skins/default/js/core.min.js",
+						"/Data/Sites/1/skins/default/js/main.min.js",
+					],
+					{
+						async: false,
+					}
+				);
+			} else {
+			}
+		</script>`

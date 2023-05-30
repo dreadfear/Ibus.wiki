@@ -52,7 +52,7 @@
 # Border Gradient with radius
 
 `	
-background-clip: border-box
-background: linear-gradient(white, white) padding-box, linear-gradient(180deg, #00CE78 -19.33%, #009556 140.03%) border-box
-border: 1px solid transparent
+background-clip: border-box;
+background: linear-gradient(white, white) padding-box, linear-gradient(180deg, #00CE78 -19.33%, #009556 140.03%) border-box;
+border: 1px solid transparent;
 `

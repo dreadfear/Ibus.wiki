@@ -46,3 +46,13 @@
 			&::-webkit-scrollbar-thumb
 				background-color: #171e26
 				border: 2px solid  #b2b2b2`
+
+
+
+# Border Gradient with radius
+
+`	
+background-clip: border-box
+background: linear-gradient(white, white) padding-box, linear-gradient(180deg, #00CE78 -19.33%, #009556 140.03%) border-box
+border: 1px solid transparent
+`

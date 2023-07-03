@@ -56,3 +56,22 @@ background-clip: border-box;
 background: linear-gradient(white, white) padding-box, linear-gradient(180deg, #00CE78 -19.33%, #009556 140.03%) border-box;
 border: 1px solid transparent;
 `
+# Iframe
+
+
+`
+	a
+		@apply overflow-hidden
+		display: block
+		width: auto
+		height: 100% !important
+		iframe
+			width: 100%
+			height: 100%
+		@media screen and ( max-width: 1024px)
+			height: 400px
+		@media screen and ( max-width: 576px)
+			height: 300px
+			iframe,object,embed
+				max-width: 100%
+`

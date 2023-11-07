@@ -275,3 +275,5 @@ Fancybox.bind("[data-fancybox]", {
 			} else {
 			}
 		</script>`
+## Price Unit
+  <add key="Product:WorkingCurrency" value="VNĐ" />

@@ -75,3 +75,12 @@ border: 1px solid transparent;
 			iframe,object,embed
 				max-width: 100%
 `
+# gradient border radius
+`	border: 1.5px solid transparent
+	background-image: linear-gradient(#ffffff, #ffffff), linear-gradient(to right, green, gold)
+	background-origin: border-box
+	background-clip: content-box, border-box`
+#   gradient border 
+`border: 1px solid
+border-image-slice: 1
+border-image-source: linear-gradient(270deg, #CFA462 1.1%, #FBCB80 52.1%, #FFD087 100%)`

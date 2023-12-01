@@ -281,7 +281,6 @@ Fancybox.bind("[data-fancybox]", {
 
 `<%@ Register Namespace="CanhCam.Web.RecruitmentUI" Assembly="CanhCam.Features.Recruitment" TagPrefix="portal" %>`
 
-`<portal:RecruitmentDisplaySettings runat="server" `
-	`UseSpamBlocking="true"`
-	`ShowAttribute="true"`
-`/>`
+`<portal:RecruitmentDisplaySettings runat="server" 
+	UseSpamBlocking="true"
+	ShowAttribute="true"/>`

@@ -276,11 +276,12 @@ Fancybox.bind("[data-fancybox]", {
 			}
 		</script>`
 ## Price Unit
-  <add key="Product:WorkingCurrency" value="VNĐ" />
-## Recruit 
+  `<add key="Product:WorkingCurrency" value="VNĐ" />`
+## Recruit
 
-<%@ Register Namespace="CanhCam.Web.RecruitmentUI" Assembly="CanhCam.Features.Recruitment" TagPrefix="portal" %>
-<portal:RecruitmentDisplaySettings runat="server" 
-	UseSpamBlocking="true"
-	ShowAttribute="true"
-/>
+`<%@ Register Namespace="CanhCam.Web.RecruitmentUI" Assembly="CanhCam.Features.Recruitment" TagPrefix="portal" %>`
+
+`<portal:RecruitmentDisplaySettings runat="server" `
+	`UseSpamBlocking="true"`
+	`ShowAttribute="true"`
+`/>`

@@ -86,15 +86,9 @@ border-image-slice: 1
 border-image-source: linear-gradient(270deg, #CFA462 1.1%, #FBCB80 52.1%, #FFD087 100%)`
 ## 3D Flip book
 CSS
-`
-	<link href="https://cdn.jsdelivr.net/npm/@dearhive/dearflip-jquery-flipbook@1.7.3/dflip/css/dflip.min.css" rel="stylesheet" type="text/css">
-	<link href="https://cdn.jsdelivr.net/npm/@dearhive/dearflip-jquery-flipbook@1.7.3/dflip/css/themify-icons.min.css" rel="stylesheet" type="text/css">
-`
+`<link href="https://cdn.jsdelivr.net/npm/@dearhive/dearflip-jquery-flipbook@1.7.3/dflip/css/dflip.min.css" rel="stylesheet" type="text/css">
+<link href="https://cdn.jsdelivr.net/npm/@dearhive/dearflip-jquery-flipbook@1.7.3/dflip/css/themify-icons.min.css" rel="stylesheet" type="text/css">`
 JS
-`
-<script src="https://cdn.jsdelivr.net/npm/@dearhive/dearflip-jquery-flipbook@1.7.3/dflip/js/dflip.min.js" type="text/javascript"></script>
-`
+`<script src="https://cdn.jsdelivr.net/npm/@dearhive/dearflip-jquery-flipbook@1.7.3/dflip/js/dflip.min.js" type="text/javascript"></script>`
 HTML 
-`
-.wrap(class="_df_book" id="df_manual_book" height="500"   source="./img/pdf-sample.pdf" )
-`
+`.wrap(class="_df_book" id="df_manual_book" height="500"   source="./img/pdf-sample.pdf" )`

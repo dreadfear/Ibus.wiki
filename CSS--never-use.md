@@ -92,8 +92,8 @@ CSS
 
 JS
 
-<script src="https://cdn.jsdelivr.net/npm/@dearhive/dearflip-jquery-flipbook@1.7.3/dflip/js/dflip.min.js" type="text/javascript"></script>
+`<script src="https://cdn.jsdelivr.net/npm/@dearhive/dearflip-jquery-flipbook@1.7.3/dflip/js/dflip.min.js" type="text/javascript"></script>`
 
 HTML 
 
-.wrap(class="_df_book" id="df_manual_book" height="500"   source="./img/pdf-sample.pdf" )
+`.wrap(class="_df_book" id="df_manual_book" height="500"   source="./img/pdf-sample.pdf" )`

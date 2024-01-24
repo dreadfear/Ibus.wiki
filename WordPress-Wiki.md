@@ -8,5 +8,5 @@ Chọn Location vị trí tất cả các page nếu là global
 ![image](https://user-images.githubusercontent.com/46348001/185353927-3a0ca294-4f1d-4861-aea4-47f139f7fdff.png)
 
 # Root Taxonomy Url
-$root_taxonomy = get_id_language(16, 'category-project-category');
-<?php echo get_term_link($root_taxonomy) ?>
+`$root_taxonomy = get_id_language(16, 'category-project-category');`
+`<?php echo get_term_link($root_taxonomy) ?>`

@@ -15,3 +15,5 @@ Chọn Location vị trí tất cả các page nếu là global
 
 ![Title Breadcrumb Taxonomy](https://github.com/dreadfear/Ibus/assets/46348001/dca22553-2d6e-45a3-bddd-478148d71377)
 
+# Menu walker Turn off 
+'hierarchical' => false,

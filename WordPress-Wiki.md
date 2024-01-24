@@ -10,3 +10,8 @@ Chọn Location vị trí tất cả các page nếu là global
 # Root Taxonomy Url
 `$root_taxonomy = get_id_language(16, 'category-project-category');`
 `<?php echo get_term_link($root_taxonomy) ?>`
+
+# Show right Taxonomy breacrumb 
+
+![Title Breadcrumb Taxonomy](https://github.com/dreadfear/Ibus/assets/46348001/dca22553-2d6e-45a3-bddd-478148d71377)
+

@@ -229,19 +229,21 @@ Sau đó qua web.config nhấn enter xuống 1 dòng
 </xsl:stylesheet>
 `
 ## Next section
-`	$(".arrow-down").click(function () {
-		var $nextElement = $(this).parent().next();
-		// Check if next element actually exists
-		if ($nextElement.length) {
-			// If yes, update:
-			// 1. $currentElement
-			// 2. Scroll position
-			$('html, body').stop(true).animate({
-				scrollTop: $nextElement.offset().top
-			}, 600);
-		}
-		return false;
-	});`
+`	
+$(".arrow-down").click(function () {
+	var $nextElement = $(this).parent().next();
+	if ($nextElement.length) {
+		$("html, body").stop(true).animate(
+			{
+				scrollTop: $nextElement.offset().top,
+			},
+			600
+		);
+	}
+	return false;
+});
+
+`
 
 
 `    <add key="UseLegacyCryptoHelper" value="false" />

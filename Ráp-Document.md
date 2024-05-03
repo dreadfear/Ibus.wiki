@@ -230,7 +230,7 @@ Sau đó qua web.config nhấn enter xuống 1 dòng
 `
 ## Next section
 
-
+`$(".arrow-down").click((function(){var t=$(this).parent().next();return t.length&&$("html, body").stop(!0).animate({scrollTop:t.offset().top},600),!1}));`
 
 ## Fancybox location
 `
